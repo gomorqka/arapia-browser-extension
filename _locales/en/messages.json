@@ -1,0 +1,7 @@
+{
+  "name": { "message": "Add to arapia" },
+  "description": { "message": "Add a job ad to your jobs on arapia.pro with one click, from the toolbar or the right-click menu." },
+  "action": { "message": "Add this job to arapia" },
+  "menuPage": { "message": "Add this job to arapia" },
+  "menuLink": { "message": "Add the linked job to arapia" }
+}

@@ -1,0 +1,7 @@
+{
+  "name": { "message": "Tilføj til arapia" },
+  "description": { "message": "Tilføj et jobopslag til dine job på arapia.pro med ét klik fra værktøjslinjen eller højrekliksmenuen." },
+  "action": { "message": "Tilføj dette job til arapia" },
+  "menuPage": { "message": "Tilføj dette job til arapia" },
+  "menuLink": { "message": "Tilføj det linkede job til arapia" }
+}
